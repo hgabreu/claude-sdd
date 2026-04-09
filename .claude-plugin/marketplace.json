@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "sdd",
-      "source": ".",
+      "source": "./",
       "description": "AI-Assisted Spec-Driven Development — formalize development process with steering context, requirements (EARS), design, tasks, and TDD implementation"
     }
   ]
