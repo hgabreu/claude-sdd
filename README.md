@@ -18,16 +18,10 @@ Each phase produces a reviewable artifact. You approve before moving on.
 
 ```bash
 # Add the marketplace
-claude plugin marketplace add <repo-url>
+claude plugin marketplace add hgabreu/claude-sdd
 
 # Install the plugin
 claude plugin install sdd@claude-sdd
-```
-
-Or for local development:
-
-```bash
-claude --plugin-dir /path/to/claude-sdd
 ```
 
 ## Quick Start
